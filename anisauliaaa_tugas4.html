@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CERITA KESEHARIAN</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script> 
+
+  <!-- Link ke file CSS eksternal -->
+  <link rel="stylesheet" href="anis.css">
+</head>
+
+<body>
+  <!-- ==================== Navbar ==================== -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">BIODATA</a>
+    <div class="navbar-nav">
+      <a href="Home.html">Home</a>
+      <a href="Tentang Kami.html">Tentang Kami</a>
+      <a class="tombol" href="Layanan.html">Layanan</a>
+      <a href="Kontak.html">Kontak</a>
+      <a href="Raisya.html">Biodata</a>
+    </div>
+  </nav>
+
+  <!-- ==================== Judul ==================== -->
+  <h1 style="text-transform: uppercase; text-align:center; margin-top:20px;">
+    CERITA KESEHARIAN
+  </h1>
+
+  <!-- ==================== Formulir ==================== -->
+  <div class="Formulir">
+    <form id="FormSaya" style="text-align:center; margin-top:20px;">
+      
+      <!-- Label + Input Nama -->
+      <label for="saya">Nama:</label><br>
+      <input type="text" id="saya" placeholder="Masukkan Nama" required><br><br>
+
+      <!-- Label + Input Kelas -->
+      <label for="aral">Kelas:</label><br>
+      <input type="text" id="aral" placeholder="Masukkan Kelas" required><br><br>
+      
+            <!-- Label + Input pergi -->
+      <label for="aril">Pergi ke:</label><br>
+      <input type="text" id="aril" placeholder="Pergi ke" required><br><br>
+
+      <!-- Tombol -->
+      <button type="submit">Kirim</button>
+      <button type="button" id="btnAlert">Tampilkan Alert</button>
+      <button type="button" id="btnDiv">Tampilkan Cerita</button>
+    </form>
+  </div>
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div>
+
+  <!-- ==================== Script Eksternal ==================== -->
+  <script src="alertanis.js"></script>
+  <script src="button_anis.js"></script>
+  <script src="divid_anis.js"></script>
+</body>
+</html>
